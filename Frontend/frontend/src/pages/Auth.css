@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --user-color: #3b82f6;
+  --user-glow: rgba(59, 130, 246, 0.4);
+  --admin-color: #f59e0b;
+  --admin-glow: rgba(245, 158, 11, 0.4);
+  --bg: #080c14;
+  --card: #0d1525;
+  --border: #1e2d45;
+  --text: #f0f6ff;
+  --muted: #64748b;
+  --input-bg: #111d2e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Sora', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ── Background ── */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+  background: var(--card);
+  border-radius: 20px;
+  padding: 32px;
+  border: 1px solid var(--border);
+}
+
+/* ── Logo ── */
+.logo-text span {
+  color: var(--user-color);
+}
+
+/* ── Role Toggle ── */
+.role-toggle {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.role-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.active-user {
+  background: linear-gradient(135deg, #1e3a8a, #2563eb);
+  color: white;
+}
+
+.active-admin {
+  background: linear-gradient(135deg, #78350f, #d97706);
+  color: white;
+}
+
+/* ── Form ── */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.input-wrap input {
+  width: 100%;
+  padding: 12px;
+  background: var(--input-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: white;
+}
+
+.input-wrap input:focus {
+  border-color: var(--user-color);
+  outline: none;
+}
+
+/* ── Buttons ── */
+.auth-submit {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-user {
+  background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+  color: white;
+}
+
+.submit-admin {
+  background: linear-gradient(135deg, #b45309, #f59e0b);
+  color: white;
+}
+
+/* ── Footer ── */
+.auth-footer a {
+  color: var(--user-color);
+}
+/* Face Section */
+.face-section {
+  margin-top: 10px;
+}
+
+.face-label {
+  font-size: 13px;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.face-video {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+  border: 1px solid var(--border);
+}
+
+.face-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.face-btn {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: var(--input-bg);
+  color: white;
+}
+
+.face-btn:hover {
+  background: #1e293b;
+}
+
+.face-success {
+  color: #22c55e;
+  font-size: 13px;
+  margin-top: 5px;
+}

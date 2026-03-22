@@ -1,0 +1,24 @@
+.fence-btn-container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.fence-btn {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  padding: 12px 24px;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fence-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 15px rgba(34, 197, 94, 0.4);
+}
+
+.fence-btn:active {
+  transform: scale(0.98);
+}

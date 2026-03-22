@@ -1,0 +1,32 @@
+# ======================
+# Backend (Spring Boot)
+# ======================
+Backend/Geo_Fencing/target/
+Backend/Geo_Fencing/.mvn/
+Backend/Geo_Fencing/build/
+Backend/Geo_Fencing/.classpath
+Backend/Geo_Fencing/.project
+Backend/Geo_Fencing/.settings/
+Backend/Geo_Fencing/.springBeans
+Backend/Geo_Fencing/.factorypath
+Backend/Geo_Fencing/.apt_generated
+Backend/Geo_Fencing/.idea/
+Backend/Geo_Fencing/*.iml
+Backend/Geo_Fencing/*.iws
+Backend/Geo_Fencing/*.ipr
+Backend/Geo_Fencing/.vscode/
+Backend/Geo_Fencing/src/main/resources/application.properties
+Backend/.metadata
+# ======================
+# Frontend (React)
+# ======================
+Frontend/frontend/node_modules/
+Frontend/frontend/build/
+Frontend/frontend/.env
+Frontend/frontend/.vscode/
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db

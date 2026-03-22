@@ -1,0 +1,90 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f2f5f9;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.card{
+  background:white;
+  padding:40px;
+  border-radius:10px;
+  width:350px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card h2{
+  text-align:center;
+  margin-bottom:20px;
+}
+
+input{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  margin-top:10px;
+  border:none;
+  background:#2563eb;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+button:hover{
+  background:#1d4ed8;
+}
+
+.link{
+  text-align:center;
+  margin-top:10px;
+}
+
+.mapContainer{
+  margin:20px;
+}
+
+.dashboard{
+  padding:20px;
+}
+
+.statusInside{
+  color:green;
+  font-weight:bold;
+}
+
+.statusOutside{
+  color:red;
+  font-weight:bold;
+}
+
+.historyTable{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:20px;
+}
+
+.historyTable th,
+.historyTable td{
+  padding:10px;
+  border:1px solid #ddd;
+  text-align:center;
+}
+
+.historyTable th{
+  background:#2563eb;
+  color:white;
+}
